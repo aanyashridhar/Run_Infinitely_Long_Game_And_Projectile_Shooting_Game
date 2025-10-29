@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: b89f2b4786779484bbfbe91798d47b54
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - axe: {instanceID: 0}
+  - sword: {instanceID: 0}
+  - arrow: {instanceID: 0}
+  - cannonBase: {instanceID: 0}
+  - cannonBarrel: {instanceID: 0}
+  - spawnPoint: {instanceID: 0}
+  - pivotPoint: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 02714435d909dc2419b0209d7bee0415
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - coconut: {instanceID: 0}
+  - chestSound: {instanceID: 0}
+  - tntSound: {instanceID: 0}
+  - treeSound: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
